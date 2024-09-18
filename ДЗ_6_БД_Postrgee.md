@@ -1,4 +1,4 @@
--- Создание расширения PostGIS
+`-- Создание расширения PostGIS
 CREATE EXTENSION IF NOT EXISTS postgis;
 
 -- Создание таблицы для достопримечательностей (landmarks)
@@ -55,3 +55,4 @@ VALUES
 (ST_SetSRID(ST_MakePoint(2.3215, 48.8656), 4326), ST_SetSRID(ST_MakePoint(2.1204, 48.8049), 4326), ST_SetSRID(ST_MakeLine(ST_MakePoint(2.3215, 48.8656), ST_MakePoint(2.1204, 48.8049)), 4326)),
 (ST_SetSRID(ST_MakePoint(2.1204, 48.8049), 4326), ST_SetSRID(ST_MakePoint(2.3499, 48.8529), 4326), ST_SetSRID(ST_MakeLine(ST_MakePoint(2.1204, 48.8049), ST_MakePoint(2.3499, 48.8529)), 4326)),
 (ST_SetSRID(ST_MakePoint(2.3431, 48.8867), 4326), ST_SetSRID(ST_MakePoint(2.2943506, 48.8588443), 4326), ST_SetSRID(ST_MakeLine(ST_MakePoint(2.3431, 48.8867), ST_MakePoint(2
+`
