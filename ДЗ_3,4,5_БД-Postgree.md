@@ -1,5 +1,3 @@
-# SQL Script for Creating and Populating the Database in PostgreSQL
-
 ```sql
 -- Create the Movie table
 CREATE TABLE Movie (
