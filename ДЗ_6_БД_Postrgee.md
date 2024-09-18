@@ -1,4 +1,7 @@
-`
+```sql
+
+sql
+Копировать код
 -- Создание расширения PostGIS
 CREATE EXTENSION IF NOT EXISTS postgis;
 
@@ -17,4 +20,5 @@ CREATE TABLE routes (
     end_location GEOMETRY(POINT, 4326) NOT NULL,
     route GEOMETRY(LINESTRING, 4326) NOT NULL
 );
-`
+
+```
